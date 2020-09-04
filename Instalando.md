@@ -5,3 +5,8 @@ Favor seguir los siguientes pasos una vez clonado el proyecto
 4) php artisan serve
 5) npm install 
 brew install
+
+nota: para limpiar 
+php artisan config:clear 
+php artisan cache:clear
+php artisan config:cache
